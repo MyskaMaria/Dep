@@ -11,7 +11,9 @@
 
 ## Онлайн-версія
 
-Посилання буде додано після публікації у Streamlit Community Cloud.
+🚗 [Відкрити застосунок «Аналіз витрат на пальне»](https://fuel-analysis-mariia.streamlit.app)
+
+Застосунок опубліковано на платформі Streamlit Community Cloud.
 
 ## Функціональні можливості
 
