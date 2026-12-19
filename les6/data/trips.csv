@@ -1,0 +1,13 @@
+date,route,distance_km,fuel_liters,price_per_liter
+2026-11-01,Katowice-Krakow,80,6.4,6.49
+2026-11-03,Katowice-Warszawa,300,22.5,6.54
+2026-11-05,Katowice-Gliwice,30,2.7,6.45
+2026-11-07,Katowice-Wroclaw,200,15.2,6.39
+2026-11-09,Katowice-Opole,-110,8.5,6.52
+2026-11-11,Katowice-Lodz,200,16.0,6.48
+2026-11-13,Katowice-Sosnowiec,15,abc,6.55
+2026-11-15,Katowice-Poznan,380,28.5,6.42
+2026-11-17,Katowice-Tychy,20,1.9,6.50
+2026-11-19,Katowice-Gdansk,520,39.0,
+2026-11-21,Katowice-Zabrze,25,2.2,6.47
+2026-11-23,Katowice-Zakopane,180,15.3,6.59

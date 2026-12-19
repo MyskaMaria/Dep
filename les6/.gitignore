@@ -1,0 +1,24 @@
+# Кеш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Віртуальне середовище
+.venv/
+venv/
+
+# Налаштування редакторів
+.vscode/
+.idea/
+
+# Системні файли
+.DS_Store
+Thumbs.db
+
+# Кеш автоматичних тестів
+.pytest_cache/
+
+# Конфіденційні дані
+.env
+.env.*
+.streamlit/secrets.toml
