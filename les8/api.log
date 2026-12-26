@@ -1,0 +1,75 @@
+2026-12-26 22:45:25,522 | INFO | GET /docs — 200
+2026-12-26 22:45:26,311 | INFO | GET /openapi.json — 200
+2026-12-26 22:45:39,532 | INFO | GET /api/trips — 200
+2026-12-26 22:45:57,470 | WARNING | GET /api/trips/9999 — 404
+2026-12-26 22:47:07,317 | INFO | GET /docs — 200
+2026-12-26 22:47:07,705 | INFO | GET /openapi.json — 200
+2026-12-26 22:47:35,335 | INFO | Створено поїздку ID=16
+2026-12-26 22:47:35,343 | INFO | POST /api/trips — 201
+2026-12-26 22:51:12,049 | WARNING | POST /api/trips — 422
+2026-12-26 22:54:17,972 | INFO | GET /docs — 200
+2026-12-26 22:54:18,762 | INFO | GET /openapi.json — 200
+2026-12-26 22:54:48,944 | INFO | Оновлено поїздку ID=16
+2026-12-26 22:54:48,957 | INFO | PUT /api/trips/16 — 200
+2026-12-26 22:55:53,665 | INFO | GET /docs — 200
+2026-12-26 22:55:54,150 | INFO | GET /openapi.json — 200
+2026-12-26 22:56:04,695 | INFO | Видалено поїздку ID=16
+2026-12-26 22:56:04,697 | INFO | DELETE /api/trips/16 — 204
+2026-12-26 22:56:25,672 | WARNING | GET /api/trips/16 — 404
+2026-12-26 22:57:51,538 | INFO | GET /docs — 200
+2026-12-26 22:57:52,057 | INFO | GET /openapi.json — 200
+2026-12-26 22:58:09,000 | INFO | GET /api/routes — 200
+2026-12-26 23:02:52,862 | INFO | GET /api/trips — 200
+2026-12-26 23:02:52,929 | INFO | GET /api/routes — 200
+2026-12-26 23:06:14,387 | INFO | GET /api/trips — 200
+2026-12-26 23:06:14,421 | INFO | GET /api/routes — 200
+2026-12-26 23:06:41,474 | INFO | GET /api/trips — 200
+2026-12-26 23:06:41,496 | INFO | GET /api/routes — 200
+2026-12-26 23:06:41,560 | INFO | Створено поїздку ID=17
+2026-12-26 23:06:41,564 | INFO | POST /api/trips — 201
+2026-12-26 23:06:41,786 | INFO | GET /api/trips — 200
+2026-12-26 23:06:41,801 | INFO | GET /api/routes — 200
+2026-12-26 23:07:55,747 | INFO | GET /api/trips — 200
+2026-12-26 23:07:55,775 | INFO | GET /api/routes — 200
+2026-12-26 23:08:32,933 | INFO | GET /api/trips — 200
+2026-12-26 23:08:32,954 | INFO | GET /api/routes — 200
+2026-12-26 23:08:46,928 | INFO | GET /api/trips — 200
+2026-12-26 23:08:46,942 | INFO | GET /api/routes — 200
+2026-12-26 23:08:47,002 | INFO | Оновлено поїздку ID=17
+2026-12-26 23:08:47,010 | INFO | PUT /api/trips/17 — 200
+2026-12-26 23:08:47,183 | INFO | GET /api/trips — 200
+2026-12-26 23:08:47,194 | INFO | GET /api/routes — 200
+2026-12-26 23:10:06,316 | INFO | GET /api/trips — 200
+2026-12-26 23:10:06,334 | INFO | GET /api/routes — 200
+2026-12-26 23:10:13,403 | INFO | GET /api/trips — 200
+2026-12-26 23:10:13,412 | INFO | GET /api/routes — 200
+2026-12-26 23:10:15,410 | INFO | GET /api/trips — 200
+2026-12-26 23:10:15,430 | INFO | GET /api/routes — 200
+2026-12-26 23:10:18,702 | INFO | GET /api/trips — 200
+2026-12-26 23:10:18,717 | INFO | GET /api/routes — 200
+2026-12-26 23:10:18,782 | INFO | Видалено поїздку ID=17
+2026-12-26 23:10:18,784 | INFO | DELETE /api/trips/17 — 204
+2026-12-26 23:10:18,879 | INFO | GET /api/trips — 200
+2026-12-26 23:10:18,888 | INFO | GET /api/routes — 200
+2026-12-26 23:12:06,654 | WARNING | GET /api/trips/17 — 404
+2026-12-26 23:18:00,331 | INFO | GET /docs — 200
+2026-12-26 23:18:01,281 | INFO | GET /openapi.json — 200
+2026-12-26 23:18:20,362 | WARNING | GET /api/trips/17 — 404
+2026-12-26 23:21:32,462 | INFO | GET /api/trips — 200
+2026-12-26 23:21:32,499 | INFO | GET /api/routes — 200
+2026-12-26 23:30:01,781 | INFO | GET /api/trips — 200
+2026-12-26 23:30:01,826 | INFO | GET /api/routes — 200
+2026-12-26 23:30:01,926 | INFO | Створено поїздку ID=18
+2026-12-26 23:30:01,934 | INFO | POST /api/trips — 201
+2026-12-26 23:30:02,634 | INFO | GET /api/trips — 200
+2026-12-26 23:30:02,646 | INFO | GET /api/routes — 200
+2026-12-26 23:31:14,712 | INFO | GET /api/trips — 200
+2026-12-26 23:31:14,744 | INFO | GET /api/routes — 200
+2026-12-26 23:31:42,118 | INFO | GET /api/trips — 200
+2026-12-26 23:31:42,174 | INFO | GET /api/routes — 200
+2026-12-26 23:31:44,185 | INFO | GET /api/trips — 200
+2026-12-26 23:31:44,206 | INFO | GET /api/routes — 200
+2026-12-26 23:31:44,316 | INFO | Видалено поїздку ID=18
+2026-12-26 23:31:44,330 | INFO | DELETE /api/trips/18 — 204
+2026-12-26 23:31:44,495 | INFO | GET /api/trips — 200
+2026-12-26 23:31:44,506 | INFO | GET /api/routes — 200

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Віртуальне середовище
+.venv/
+venv/
+
+# Тимчасові файли SQLite
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Локальні налаштування
+.env
+.vscode/

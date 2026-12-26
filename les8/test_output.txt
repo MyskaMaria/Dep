@@ -1,0 +1,53 @@
+HOMEWORK 8 — FASTAPI + SQLITE + STREAMLIT
+Author: Mariia Hrebenshchykova
+
+AUTOMATED API TESTS
+Test database: temporary copy of my_app.db
+
+PASS GET all trips           200
+PASS GET routes              200
+PASS GET one trip            200
+PASS GET missing trip        404
+PASS POST invalid fuel       422
+PASS POST invalid date       422
+PASS POST missing route      404
+PASS POST valid trip         201
+PASS PUT valid trip          200
+PASS PUT missing trip        404
+PASS PUT invalid price       422
+PASS GET after reconnect     200
+PASS DELETE valid trip       204
+PASS DELETE again            404
+PASS GET deleted trip        404
+
+RESULT: 15/15 PASS
+
+ADDITIONAL CHECKS
+
+Python syntax check          PASS
+SQLite integrity check       PASS
+Foreign key check            PASS
+Required files check         PASS
+API log check                PASS
+Screenshots check            PASS
+
+MANUAL TESTS
+
+All endpoints in Swagger UI  PASS
+Streamlit GET                PASS
+Streamlit POST               PASS
+Streamlit PUT                PASS
+Streamlit DELETE             PASS
+Delete confirmation          PASS
+Data persistence after
+server restart               PASS
+
+FINAL DATASET
+
+Trips:                       15
+Routes:                      13
+Total distance:              2250 km
+Total fuel:                  175.20 L
+Total cost:                  1137.18 PLN
+
+All checks completed successfully.
